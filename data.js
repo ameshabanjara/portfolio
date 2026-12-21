@@ -43,7 +43,7 @@ window.SITE = {
       media: { type: "img", src: "images/potato-frankie.jpg", cap: "Potato and my cat Frankie, napping together" } },
     { title: "Drumming", doodle: "drum", x: 21, y: 0, w: 8, r: 8,
       text: "I’ve played drums for everything from Mexican and Nepali songs to marching band. I’ve even played upside down! These days, I play in a student band at Stanford called Pigeon.",
-      media: [{ type: "video", src: "images/drums-practice.mp4" }, { type: "video", src: "images/drums-show.mp4" }, { type: "video", src: "images/drums-garage.mp4" }, { type: "video", src: "images/drums-graduation.mp4" }] },
+      media: [{ type: "img", src: "images/drums-show.jpg" }, { type: "img", src: "images/drums-garage.jpg" }, { type: "img", src: "images/drums-graduation.jpg" }, { type: "img", src: "images/drums-marching.jpg" }] },
     { title: "Momo", cutout: "images/momo-cutout.png", doodle: "momo", x: 38, y: 6, w: 11, r: -4,
       text: "I love momo, but I think I love making it with my family even more. My dad makes the achar (sauce), my mom and I fold the momo, and my siblings hang out in the kitchen while we all talk. It’s one of my favorite things to do at home.",
       media: { type: "img", src: "images/momo-making.jpg" } },
