@@ -160,6 +160,7 @@ const experience = () => {
   return `
   <section class="band white sec reveal" id="experience">
     ${h2('my', 'experience')}
+    <p class="meta swipe">swipe &rarr;</p>
     <div class="exp">${feat.map(e => `
       <article class="ex">
         ${pic(e)}
@@ -177,8 +178,10 @@ const projects = () => `
   <section class="band white sec reveal" id="projects">
     ${h2('my', 'projects')}
     <p class="txt cap">${S.projectsIntro}</p>
+    <p class="meta swipe">swipe &rarr;</p>
     <div class="pgrid">${S.projects.map(p => `
       <article class="proj">
+        ${p.img ? `<button class="pthumb" type="button" data-img="${p.img}" aria-label="View ${p.name} larger"><img src="${p.img}" alt="${p.name} screenshot" loading="lazy"></button>` : ''}
         <h3>${p.name}</h3>
         <p class="txt">${cap(p.blurb || p.desc)}</p>
         ${p.award ? `<p class="txt award">${p.award}</p>` : ''}
@@ -215,3 +218,16 @@ if ('IntersectionObserver' in window && !reduce) {
   $$('.reveal').forEach(el => io.observe(el));
 } else $$('.reveal').forEach(el => el.classList.add('in'));
 })();
+// Project image lightbox: click a thumbnail to view it larger
+{
+  const box = document.createElement('dialog');
+  box.className = 'lbox';
+  box.innerHTML = '<img alt=""><button type="button" class="lbx" aria-label="Close">&times;</button>';
+  document.body.appendChild(box);
+  const big = box.querySelector('img');
+  document.querySelectorAll('.pthumb').forEach(b => b.addEventListener('click', () => {
+    big.src = b.dataset.img; big.alt = b.querySelector('img').alt;
+    box.showModal();
+  }));
+  box.addEventListener('click', e => { if (e.target !== big) box.close(); });
+}

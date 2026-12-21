@@ -3,7 +3,7 @@ window.SITE = {
   greeting: "Namaste, I’m Amesha!",
   nameNepali: "अमेशा बन्जारा",
   nameEnglish: "amesha banjara",
-  lead: "I’ve been keeping journals since I was eight, so I figured my portfolio should feel like one too. Consider this a collection of my work, my thoughts, and the things that make me, me.",
+  lead: "I've been journaling since I was eight, so naturally, my little corner of the internet had to feel like a journal too. Here's a collection of things I've built, thoughts I've had, and little pieces of my life.",
   welcome: "welcome to my world!",
   tagline: "Nepali American first-gen CS student @ Stanford building product-driven technology with meaningful impact. Interested in the intersection of tech, business, and data, and in ideas that are too interesting not to explore.",
   degree: "Computer Science (Human-Computer Interaction) @ Stanford",
@@ -22,7 +22,7 @@ window.SITE = {
   mind: [
     { h: "People & their stories.", doodle: "chat", t: "I LOVE learning about people’s lives, the decisions they’ve made, and the experiences that have shaped them. Some of the most interesting conversations I’ve had have been with Uber drivers. There’s so much you can learn just by asking someone the right questions." },
     { h: "Being intentional with words.", doodle: "mic", t: "I believe the words we use and surround ourselves with have a big influence on how we think. I’ve become more intentional about the things I say out loud and even about the music I listen to (rap is good for confident lyrics - shoutout drake)." },
-    { h: "Documenting life.", doodle: "camera", t: "I love taking pictures, filming little vlogs for myself, and journaling. I think it's so special that I can go back and read what was going through my head in fourth grade. We'll always have pictures of the big milestones, but I'm just as interested in remembering what an ordinary Tuesday looked like. Even something as simple as riding in the backseat of our family car and talking to my parents feels like a moment worth keeping now that I drive myself." },
+    { h: "Documenting life.", doodle: "camera", t: "I love taking pictures, filming little vlogs for myself, and journaling. I think it's so special that I can go back and read what was going through my head in fourth grade. We'll always have pictures of the big milestones, but I'm just as interested in remembering what an ordinary Thursday looked like. Even something as simple as riding in the backseat of our family car and talking to my parents feels like a moment worth keeping now that I drive myself." },
     { h: "Mindfulness & well-being.", doodle: "eye", t: "I’ve become really interested in the little things we can do every day to take care of our minds and bodies. One thing I recently learned about is panoramic vision and how widening our field of view may help us feel calmer. It made me realize how much of my day I spend looking at things directly in front of me. I try to make more time for walks, being outside, and simply taking in my surroundings.", links: [{ t: "More on panoramic vision", u: "https://www.hubermanlab.com/episode/how-nature-other-physical-environments-impact-your-focus-cognition-health-marc-berman" }] },
     { h: "Mentorship.", doodle: "books", t: "Being the oldest of three siblings and a first-generation college student, I know what it’s like to figure things out as you go. One of my favorite quotes is “reach higher and higher heights, but always build ladders for the ones coming behind you.”" }
   ],
@@ -42,10 +42,10 @@ window.SITE = {
       text: "I love dogs, especially dachshunds! Meet Potato, my one-year-old puppy.",
       media: { type: "img", src: "images/potato-frankie.jpg", cap: "Potato and my cat Frankie, napping together" } },
     { title: "Drumming", doodle: "drum", x: 21, y: 0, w: 8, r: 8,
-      text: "I’ve played drums for everything from Mexican and Nepali songs to marching band. I’ve even played upside down! These days, I play in a student band at Stanford called Pigeon.",
+      text: "I've been playing the drums since sixth grade and have performed in Nepali bands, Mexican bands, marching bands, and drumlines. I've even played upside down on the local news! More recently, my friends and I started a band at Stanford called Pigeon.",
       media: [{ type: "img", src: "images/drums-graduation.jpg" }, { type: "img", src: "images/drums-garage.jpg" }, { type: "img", src: "images/drums-marching.jpg" }, { type: "img", src: "images/drums-show.jpg" }] },
     { title: "Momo", cutout: "images/momo-cutout.png", doodle: "momo", x: 38, y: 6, w: 11, r: -4,
-      text: "I love momo, but I think I love making it with my family even more. My dad makes the achar (sauce), my mom and I fold the momo, and my siblings hang out in the kitchen while we all talk. It’s one of my favorite things to do at home.",
+      text: "My favorite food has to be momo (with tacos and sushi tied for second). One of my favorite things to do at home is make momo with my family. My dad makes the achar (sauce), my mom prepares the filling, and I fold the momo while we all hang out and talk in the kitchen.",
       media: { type: "img", src: "images/momo-making.jpg" } },
     { title: "Content creation", doodle: "camcorder", x: 61, y: 2, w: 8, r: 6,
       text: "I started creating content because I wanted to be the mentor I didn’t have for as many people as I could. I love sharing my experiences, making information more accessible, and building a community along the way. The name comes from when I was little: I loved doing art and signed every piece “By: Amesha,” so when I started posting, @byameshaa felt like the obvious handle.",
@@ -60,12 +60,12 @@ window.SITE = {
     { title: "Stanford", cutout: "images/stanford-cutout.png", doodle: "hoover", x: 29, y: 46, w: 11, r: -3,
       text: "Stanford is such a special place, and I’m so grateful I get to spend four years here. From the people I’ve met to the random conversations, unexpected opportunities, and little everyday memories, there’s so much about this place that I love.",
       media: { type: "img", src: "images/big-game.jpg", cap: "me at my senior year Stanford v. Cal Big Game, my favorite week of the year (we won)" } },
-    { title: "Spotify", doodle: "notes", x: 52, y: 54, w: 7, r: 5,
+    { title: "Music", doodle: "notes", x: 52, y: 54, w: 7, r: 5,
       text: "I’m almost always listening to music and love exploring all kinds of genres. I make monthly playlists because they become little soundtracks to my life. Listening back to them takes me right back to whatever was happening in my life that month.",
       media: { type: "img", src: "images/first-concert.jpg", cap: "me after my very first concert (jack harlow!)" } },
     { title: "Family business", cutout: "images/like-mountains.png", doodle: "box", x: 71, y: 50, w: 11, r: -4,
-      text: "I’ve been working on my family’s e-commerce business since high school. It’s given me the opportunity to experiment with everything from sales and marketing to software and automation. So much of how I approach building products and understanding customers today comes from that experience.",
-      media: { type: "img", src: "images/warehouse.jpg", cap: "the warehouse where I grew up and spent a lot of time after school" } }
+      text: "I've been involved in my family's business since I was four, back when my marketing strategy consisted of wearing hats, looking cute, and smiling for the camera. Unfortunately, I'm a little too old for that strategy to work now, so I've moved on to e-commerce, marketing, and software automation. A lot of how I think about products, business, and customers today comes from growing up with this experience.",
+      media: { type: "img", src: "images/warehouse.jpg", cap: "I practically grew up in storage units and warehouses surrounded by boxes." } }
   ],
   aboutPhoto:  "images/pfp.jpg",
 
@@ -259,16 +259,16 @@ window.SITE = {
       name: "Kyro",
       blurb: "Your calendar knows when you’re free, but does it know when you have the energy? Kyro is an emotional scheduling app that helps you plan your day around how you feel, not just your time. Won Best Concept & Most Novel Product at the Stanford CS147 Expo.", img: "images/kyro.png",
       tags: ["React Native", "Expo", "Supabase", "Gemini API"],
-      link: "https://web.stanford.edu/class/cs147/projects/DesignforMentalWellbeing/Kyro/", cta: "Project page"
+      link: "https://lnkd.in/p/g4shfGUJ", cta: "Project page"
     },
     {
-      name: "Selli",
+      name: "Selli", img: "images/selli.png",
       blurb: "A student-to-student marketplace that makes campus buying and selling easier through price negotiations, a live map of pickup spots, and personalized listing notifications.",
       tags: ["React Native", "Expo", "Supabase", "MapLibre", "TypeScript"],
       link: "https://github.com/cs147L-26au/team15-final-project", cta: "GitHub"
     },
     {
-      name: "Lounge Reservations",
+      name: "Lounge Reservations", img: "images/lounge.png",
       blurb: "As an RA, I replaced our text-based lounge reservation process with a web app that automates bookings, cancellations, policy enforcement, photo submission deadlines, and email confirmations.",
       tags: ["Google Apps Script", "JavaScript"]
     },
@@ -279,8 +279,8 @@ window.SITE = {
       link: "https://devpost.com/software/genuius-your-genuine-genius", cta: "Devpost"
     },
     {
-      name: "SiftAI",
-      blurb: "A Slackbot that reduces notification overload by identifying messages relevant to your interests through semantic matching and using Gemini to determine which ones are worth an interruption.",
+      name: "SiftAI", img: "images/siftai.svg",
+      blurb: "Built at the Slackday Hackathon, SiftAI is a Slackbot that reduces notification overload by identifying messages relevant to your interests through semantic matching and using Gemini to determine which ones are worth an interruption. It was put into testing on Slack’s internal workspace.",
       tags: ["MiniLM", "Gemini API", "Slack API", "Python", "Node.js"]
     },
     {
